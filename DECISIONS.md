@@ -6,7 +6,7 @@ defense this semester, they ask exactly these questions.
 
 | # | Date | Decision | Alternatives considered | Criteria used | Evidence (link) | Assumptions still uncertain |
 |---|---|---|---|---|---|---|
-| 1 | | *e.g. Sizing exercise: chose the unmanned track* | *unmanned, manned* | *component availability, familiarity, scope* | *`00-drone-sizing-exercise/sizing-table.csv`* | *how these numbers compare to the real course constraints, not yet set* |
+| 1 |8.21.26 |Chose to devlop an autonomous mapping and reconnaissance drone designed for terrain assessment and search-and-rescue applications.  | *unmanned| *component availability, familiarity, scope* | *`00-drone-sizing-exercise/sizing-table.csv`* | *how these numbers compare to the real course constraints, not yet set* |
 | 2 | | | | | | |
 
 **A good row survives the question: "Why should I believe this was the right
