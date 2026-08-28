@@ -1,14 +1,14 @@
 Component,Onboard or Ground,Qty,Unit mass (g),Total mass (g),Part found (name + link),Price ($),Notes
 Frame,Onboard,1,100,100,n/a - assumed,n/a,"FIXED VALUE - designed later in the course, do not change"
 Wiring / Connectors / Power Distribution,Onboard,1,20,20,n/a - assumed,n/a,"FIXED VALUE - given allowance, do not change"
-Motors,Onboard,4,,,,,must cite a real thrust source - one of the README's 3 candidates (researched) or your own documented motor
-ESC (4-in-1),Onboard,1,,,,,
-Propellers (+ spares),Onboard,4,,,,,buy spares; only the 4 flying count toward mass
-Battery (LiPo),Onboard,1,,,,,
-Flight Controller,Onboard,1,,,,,
-RC Receiver,Onboard,1,,,,,receiver only - matched to your transmitter
-RC Transmitter,Ground - excluded,1,,,,,handheld controller; does not count toward vehicle mass
-Companion Computer (Track A only),Onboard,1,,,,,leave blank if Track B
-Camera (Track A only),Onboard,1,,,,,leave blank if Track B
-GPS Module (Track A only),Onboard,1,,,,,leave blank if Track B
-Total (Onboard only),,,,,,,sum of Total mass for all Onboard rows - this is your W
+Motors,Onboard,4,31.6,126.4,https://www.getfpv.com/iflight-xing2-2207-motor-1855kv-2755kv.html,125.96,"iFlight XING2 2207 2755KV; must cite a real thrust source"
+ESC (4-in-1),Onboard,1,10,10,https://www.racedayquads.com/products/fettec-sfoc-50a-2-8s-4-in-1-esc?keyword=4-in-1%20Brushless%20ESC,83.49,
+Propellers (+ spares),Onboard,4,3.7,14.8,https://pyrodrone.com/products/ethix-s5-light-grey-2cw-2ccw-poly-carbonate,19.96,"Buy spares; only the 4 flying propellers count toward mass"
+Battery (LiPo),Onboard,1,179,179,https://www.getfpv.com/xilo-1500mah-4s-100c-lipo-battery.html,26.99,"4S LiPo"
+Flight Controller,Onboard,1,5,5,https://pyrodrone.com/products/iflight-blitz-mini-f7-flight-controller-stm32f722-mpu6000-20x20mm,63.99,
+RC Receiver,Onboard,1,1.8,1.8,https://pyrodrone.com/products/iflight-expresslrs-elrs-500mw-receiver-2-4ghz-choose-antenna?variant=41086995595307,29.99,"Receiver only - matched to transmitter"
+RC Transmitter,Ground - excluded,1,532.5,532.5,https://radiomasterrc.com/collections/boxer-radio/products/boxer-radio-transparent-version,153.99,"Handheld controller; does not count toward vehicle mass"
+Companion Computer (Track A only),Onboard,1,80,80,https://www.raspberrypi.com/products/raspberry-pi-5/,305.00,"Track A"
+Camera (Track A only),Onboard,1,1.7,1.7,https://pyrodrone.com/products/runcam-atom-w-130-800tvl-lightweight-analog-fpv-camera,25.99,"Track A"
+GPS Module (Track A only),Onboard,1,2.16,2.16,https://pyrodrone.com/products/newbeedrone-m10q-micro-gps-module-with-compass,19.99,"Track A"
+Total (Onboard only),,,,541.86,,,Sum of Total mass for all Onboard rows - this is your W
