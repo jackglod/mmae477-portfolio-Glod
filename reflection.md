@@ -1,21 +1,51 @@
-# Reflection — precision-sizing pass
+# Reflection — shear force, bending moment, and self-weight
 
-## What changed since your first pass (00)
+## What changed since your last pass (01)
 
-In my first sizing pass, I used rough mass and cost ranges for most of the components. For this pass, I replaced those estimates with specific parts and their published masses and prices. I also tightened the motor selection to the iFlight XING2 2207 2755KV so that the motor matches the 4S battery used in the build and has documented thrust data at a matching voltage. After correcting the onboard mass calculation and excluding the handheld RC transmitter, the total onboard vehicle mass is 541.86 g.
+*(A few sentences: anything you caught or revised in your `01` numbers
+while pulling T_hover forward into this pass?)*
+
 
 ## Your numbers
 
-- Total onboard vehicle mass, W (g): 541.86 g
-- Battery cell count (S): 4S
-- Hover thrust needed per motor, T = W / 4 (g): 541.86 / 4 = 135.47 g
-- Motor you're checking against: iFlight XING2 2207 2755KV
-- That motor's max thrust at a matching cell count (g), and where you found it (name + link): 1321 g at 16.0 V using a 5.1 x 4.0 propeller. Source: Thingbits iFlight XING2 2207 Prop Test Report
-- Margin = T / max thrust (%): (135.47 / 1321) x 100 = 10.25%
-- Does this clear the 35% target?: Yes. The calculated margin is 10.25%, which is below the 35% target and leaves substantial thrust headroom above the thrust required for hover.
+- P = T_hover, per-motor hover thrust from `01` (gf):
+- Arm length, L (mm): 120 (given)
+- M(0), idealized / point-load-only (gf·mm):
 
-Source link: https://www.thingbits.net/products/iflight-xing2-2207-unibell-fpv-brushless-motor
+**Analysis 1 — flat plate**
+- Material (CF or aluminum):
+- Part sourced (name + link):
+- Width x thickness (mm):
+- Density, rho, and where it came from (g/mm³ or g/cm³ + source):
+- Area, A (mm²):
+- w0 = rho x A (gf/mm):
+- Total arm self-weight, w0 x L (gf):
+- M(0) with self-weight included (gf·mm):
+- Change in M(0) from self-weight, as a percent of the idealized value:
+
+**Analysis 2 — round tube**
+- Material (the other one — CF or aluminum):
+- Part sourced (name + link):
+- Outer diameter x wall thickness (mm):
+- Density, rho, and where it came from (g/mm³ or g/cm³ + source):
+- Area, A (mm²):
+- w0 = rho x A (gf/mm):
+- Total arm self-weight, w0 x L (gf):
+- M(0) with self-weight included (gf·mm):
+- Change in M(0) from self-weight, as a percent of the idealized value:
+
+## Comparing the two
+
+- Which of your two candidates has the lower M(0) — the plate or the tube?
+- Your best guess as to why: is it mostly the material (density
+  difference), mostly the shape (area difference), or genuinely both? You
+  don't have enough data here to prove it cleanly — say what you'd need to
+  check to actually isolate the cause.
+- Is self-weight actually negligible for a build this size? What would
+  have to change (bigger arm, heavier material, lighter thrust) for that
+  answer to flip?
 
 ## Anything still hard to pin down
 
-The published thrust test does not use the exact same propeller as my build. My selected Ethix S5 propeller is a 5 x 4 three-blade propeller, while the closest published test uses a 5.1 x 4.0 propeller. Because the diameter and pitch are very close, I used that test as the closest available comparison. Actual thrust may differ slightly due to propeller geometry, battery voltage under load, and real operating conditions.
+*(What's still an assumption or a guess here, and why? Real gaps are fine
+to name.)*
