@@ -11,7 +11,7 @@
 ## Young's modulus
 
 - E, from a datasheet or reference (GPa): 68.9 GPa
-- Source (link or citation): ASM/MatWeb, Aluminum 6061-T6 / 6061-T651 material data sheet
+- Source (https://www.azom.com/article.aspx?ArticleID=6636&)): ASM/MatWeb, Aluminum 6061-T6 / 6061-T651 material data sheet
 - E converted to gf/mm^2 (E_GPa x 101,972): 7,025,870.8 gf/mm^2
 
 ## Hand calc
