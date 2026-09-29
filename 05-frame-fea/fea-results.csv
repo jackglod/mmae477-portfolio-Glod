@@ -5,4 +5,4 @@ fillet_3,fillet,hover,3 (finest),9880,135.465,1.328,0.1007,,von Mises,4.943,504.
 sharp_1,sharp,hover,1 (default),7632,135.465,1.328,0.1030,,von Mises,5.374,547.987,sharp inside arm-root corner where arm meets body,,
 sharp_2,sharp,hover,2,7382,135.465,1.328,0.1029,,von Mises,4.803,489.762,sharp inside arm-root corner where arm meets body,,
 sharp_3,sharp,hover,3 (finest),9706,135.465,1.328,0.1032,,von Mises,5.919,603.560,sharp inside arm-root corner where arm meets body,,
-fullthrottle,fillet,full_throttle,3 (finest),9880,1321,12.955,0.982,,von Mises,48.22,4916.993,inside arm-root fillet / arm-to-body transition,,
+fullthrottle,fillet,full_throttle,3 (finest),9880,1321,12.955,0.982,,von Mises,48.22,4916.993,inside arm-root fillet / arm-to-body transition,12.433,1267.822
