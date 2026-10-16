@@ -5,7 +5,7 @@ step,quantity,value,units,source / notes
 2,hover thrust per motor T_hover,135.465,g,W / 4
 3,motor (name and KV),iFlight XING2 2207 2755KV,,existing motor choice
 3,propeller,Ethix S5 5x4x3,,bench data approximated using closest tested HQProp Durable 5x4.3x3 V2S
-3,thrust table source,muteFPV XING2 2207 2755KV 4S bench test,,independent test; closest tested prop HQProp Durable 5x4.3x3 V2S
+3,thrust table source,https://www.youtube.com/watch?v=JW4OAYa6rsQ,,independent test; closest tested prop HQProp Durable 5x4.3x3 V2S
 3,hover throttle,21.18,%,slight linear extrapolation below 25% test point
 3,hover current (battery),2.084,A,slight linear extrapolation from 25% point: 159.9 g at 2.46 A
 3,hover rpm,9465,rpm,estimated from measured 75% thrust/RPM using T proportional to RPM^2
